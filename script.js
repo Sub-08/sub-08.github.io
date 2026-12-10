@@ -29,7 +29,7 @@ if (saisie) {
     network: "Mes projets réseau : goto projets",
     system: "Mes projets système : goto projets",
     project: "Mes projets : goto projets",
-    contact: "subhan.ilyas@gmail.com"
+    contact: "ilyasubhan95@gmail.com"
   };
   const histo = []; let pos = 0;
   ecrire("Tapez 'help', 'apt install cv' ou 'cat cv.txt'.");
