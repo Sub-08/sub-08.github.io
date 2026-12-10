@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veille - Subhan ILYAS | BTS SIO SISR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div>
+  <a class="logo" href="index.html">&lt;Subhan.SISR /&gt;</a>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="presentation.html">Présentation</a>
+    <a href="epreuves.html">Épreuves</a>
+    <a href="atelier.html">Projets</a>
+    <a href="veille.html">Veille</a>
+  </nav>
+  <a class="btn-contact" href="contact.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>Contact</a>
+</div></header>
+<main>
+<h1>Veille technologique et juridique</h1>
+<p class="sous-titre">Sujet : la migration de Windows vers Linux dans l'administration française.</p>
+
+<h2>Le sujet</h2>
+<p>En avril 2026, la DINUM (direction interministérielle du numérique) a annoncé qu'elle quittait Windows pour Linux sur ses postes de travail, et a demandé à tous les ministères de présenter un plan pour réduire leur dépendance aux logiciels non européens. Je suis ce sujet parce qu'il touche directement le métier d'administrateur systèmes et réseaux, et le secteur public dans lequel je travaille en alternance.</p>
+
+<h2>Veille technologique</h2>
+<div class="grille" style="grid-template-columns:repeat(auto-fit,minmax(340px,1fr))">
+  <div class="projet postit-jaune"><h3>Pourquoi quitter Windows ?</h3><p>Souveraineté numérique, coût des licences Microsoft, fin du support de Windows 10 (octobre 2025) et volonté de moins dépendre des géants américains.</p></div>
+  <div class="projet postit-menthe"><h3>Les exemples</h3><p>Réussite : la Gendarmerie nationale, sous GendBuntu (Ubuntu) depuis 2008, sur plus de 70 000 postes. Échec : Munich, passée sous Linux en 2003 puis revenue sous Windows en 2017. En cours : le Schleswig-Holstein (Allemagne), environ 30 000 postes.</p></div>
+  <div class="projet postit-ciel"><h3>Le côté technique</h3><p>Remplacer l'écosystème Microsoft : annuaire (Active Directory), chiffrement des postes (BitLocker → LUKS), déploiement et mises à jour à grande échelle, compatibilité des applications métier, formation des techniciens et des utilisateurs.</p></div>
+  <div class="projet postit-rose"><h3>Ce que je suis</h3><p>Les plans des ministères attendus à l'automne 2026, les distributions choisies, l'avancée de la migration de la DINUM, les retours des agents et les éventuels retards.</p></div>
+</div>
+
+<h2>Synthèses datées</h2>
+<ul class="timeline">
+  <li><strong>2008</strong> : la Gendarmerie nationale commence à déployer GendBuntu sur ses postes.</li>
+  <li><strong>2017</strong> : Munich abandonne Linux (LiMux) et revient vers Windows.</li>
+  <li><strong>2024</strong> : le Schleswig-Holstein lance sa migration vers Linux et LibreOffice.</li>
+  <li><strong>Octobre 2025</strong> : fin du support de Windows 10.</li>
+  <li><strong>8 avril 2026</strong> : la DINUM annonce sa sortie de Windows au profit de Linux.</li>
+  <li><strong>Automne 2026</strong> : les ministères doivent rendre leur plan de réduction des dépendances.</li>
+</ul>
+
+<h2>Veille juridique</h2>
+<div class="grille">
+  <div class="projet postit-jaune"><h3>Souveraineté des données</h3><p>Le Cloud Act américain (2018) permet aux autorités des États-Unis de demander des données à leurs entreprises, même quand elles sont hébergées en Europe. C'est une des raisons pour lesquelles l'État veut réduire sa dépendance à Microsoft.</p></div>
+  <div class="projet postit-menthe"><h3>RGPD / CNIL</h3><p>Protection des données personnelles des citoyens et des agents : le choix des outils et de l'hébergement doit garantir que les données restent protégées et sous contrôle.</p></div>
+</div>
+
+<h2>Sources</h2>
+<ul>
+  <li><a href="https://www.it-connect.fr/la-france-abandonne-windows-au-profit-de-linux-facile-a-dire-difficile-a-faire/" target="_blank" rel="noopener">IT-Connect : La France abandonne Windows au profit de Linux</a></li>
+  <li><a href="https://linuxfr.org/news/souverainete-numerique-reduction-des-dependances-extra-europeennes-migration-de-windows-vers-linux-a-la-dinum" target="_blank" rel="noopener">LinuxFr : Migration de Windows vers Linux à la DINUM</a></li>
+  <li><a href="https://acteurspublics.fr/articles/400-postes-concernes-dici-lete-la-dsi-de-letat-precise-les-contours-de-sa-migration-vers-linux/" target="_blank" rel="noopener">Acteurs publics : La DSI de l'État précise sa migration vers Linux</a></li>
+  <li><a href="https://fr.wikipedia.org/wiki/GendBuntu" target="_blank" rel="noopener">Wikipédia : GendBuntu</a></li>
+  <li><a href="https://www.cnil.fr" target="_blank" rel="noopener">CNIL</a></li>
+  <li><a href="https://cyber.gouv.fr" target="_blank" rel="noopener">ANSSI</a></li>
+</ul>
+<p>Méthode : flux RSS (IT-Connect, LinuxFr, LeMagIT), alertes Google « DINUM Linux » et « GendBuntu », synthèse mise à jour chaque mois.</p>
+</main>
+<footer>Subhan ILYAS - Portfolio BTS SIO option SISR</footer>
+<script src="script.js" defer></script>
+</body>
+</html>

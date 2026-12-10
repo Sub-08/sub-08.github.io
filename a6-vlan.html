@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A6 : Devoir VLAN - Segmentation et routage inter-VLAN - Subhan ILYAS | BTS SIO SISR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div>
+  <a class="logo" href="index.html">&lt;Subhan.SISR /&gt;</a>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="presentation.html">Présentation</a>
+    <a href="epreuves.html">Épreuves</a>
+    <a href="atelier.html">Projets</a>
+    <a href="veille.html">Veille</a>
+  </nav>
+  <a class="btn-contact" href="contact.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>Contact</a>
+</div></header>
+<main>
+<h1>A6 : Devoir VLAN - Segmentation et routage inter-VLAN</h1>
+<p class="sous-titre">Contexte : devoir en formation, réalisé sous Cisco Packet Tracer</p>
+<h2>Contexte et besoin</h2><ul><li>Concevoir le réseau de deux sites reliés entre eux, en séparant les machines dans des VLAN différents.</li><li>Site A : VLAN 10 et VLAN 20. Site B : VLAN 30 et VLAN 40.</li><li>Les machines doivent recevoir automatiquement leur adresse IP et pouvoir communiquer entre VLAN et entre les deux sites.</li></ul>
+<h2>Mise en œuvre</h2>
+<figure class="guide-ref"><a href="images/a6-topologie.svg" target="_blank" rel="noopener"><img src="images/a6-topologie.svg" alt="Schéma de la topologie réseau"></a><figcaption>Topologie du réseau : deux routeurs ISR 4331 reliés en /30, un switch de niveau 3 et deux switchs d'accès par site.</figcaption></figure>
+<ul><li><b>Switchs d'accès (2960) :</b> chaque poste est branché sur un port en mode access dans son VLAN, et la liaison montante est en mode trunk.</li><li><b>Switchs de niveau 3 (3560) :</b> liaisons trunk en encapsulation 802.1Q vers les switchs d'accès et vers le routeur.</li><li><b>Routage inter-VLAN (router-on-a-stick) :</b> une sous-interface par VLAN sur chaque routeur, qui sert de passerelle (192.168.10.1, 192.168.20.1, 192.168.30.1, 192.168.40.1).</li><li><b>DHCP :</b> un pool d'adresses par VLAN configuré sur les routeurs, avec la passerelle exclue de la distribution.</li><li><b>Liaison entre les sites :</b> réseau 10.10.10.0/30 entre les deux routeurs, avec des routes statiques vers les VLAN de l'autre site.</li></ul>
+<p class="legende">Extrait de la configuration du Router0 :</p>
+<pre class="code">interface GigabitEthernet0/0/0.10
+ encapsulation dot1Q 10
+ ip address 192.168.10.1 255.255.255.0
+interface GigabitEthernet0/0/0.20
+ encapsulation dot1Q 20
+ ip address 192.168.20.1 255.255.255.0
+ip dhcp excluded-address 192.168.10.1
+ip dhcp pool VLAN10
+ network 192.168.10.0 255.255.255.0
+ default-router 192.168.10.1
+interface GigabitEthernet0/0/1
+ ip address 10.10.10.1 255.255.255.252
+ip route 192.168.30.0 255.255.255.0 10.10.10.2
+ip route 192.168.40.0 255.255.255.0 10.10.10.2</pre>
+<p class="legende">Extrait de la configuration d'un switch d'accès :</p>
+<pre class="code">interface FastEthernet0/1
+ switchport mode access
+ switchport access vlan 20
+interface FastEthernet0/2
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20</pre>
+<h2>Tests et résultats</h2><ul><li>Vérification que chaque machine reçoit bien une adresse IP du bon VLAN par DHCP (<code>ipconfig</code>).</li><li>Tests de <code>ping</code> entre deux VLAN d'un même site, puis entre les deux sites.</li></ul>
+<h2>Compétences mobilisées</h2><ul><li>Créer des VLAN et configurer des ports en mode access et trunk (802.1Q).</li><li>Mettre en place un routage inter-VLAN avec des sous-interfaces.</li><li>Configurer un service DHCP sur un routeur Cisco.</li><li>Relier deux réseaux avec du routage statique.</li><li><b>Compétences du référentiel :</b> mettre à disposition des utilisateurs un service informatique, gérer le patrimoine informatique.</li></ul>
+<p><a class="btn" href="Devoir-VLAN-Subhan-ILYAS.pkt" download>Télécharger le fichier Packet Tracer (.pkt)</a></p>
+<p><a class="btn" href="atelier.html">Retour aux projets</a></p>
+</main>
+<footer>Subhan ILYAS - Portfolio BTS SIO option SISR</footer>
+<script src="script.js" defer></script>
+</body>
+</html>

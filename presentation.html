@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Présentation - Subhan ILYAS | BTS SIO SISR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div>
+  <a class="logo" href="index.html">&lt;Subhan.SISR /&gt;</a>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="presentation.html">Présentation</a>
+    <a href="epreuves.html">Épreuves</a>
+    <a href="atelier.html">Projets</a>
+    <a href="veille.html">Veille</a>
+  </nav>
+  <a class="btn-contact" href="contact.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>Contact</a>
+</div></header>
+<main>
+<h1>Présentation</h1>
+<p class="sous-titre">Mon profil, mon parcours, mon entreprise et mon école.</p>
+  <h2>Présentation du candidat</h2>
+  <div class="apropos">
+    <figure class="polaroid">
+      <div class="etiquette">about me</div>
+      <div class="photo">SI</div><!-- ta photo : dépose juste le fichier dans le dossier images/ sous le nom photo.jpg (ou .png / .webp), elle s'affichera toute seule -->
+      <figcaption>moi, futur admin réseau ✏️</figcaption>
+    </figure>
+    <p>Je m'appelle Subhan ILYAS. J'ai passé un bac général avec les spécialités physique-chimie et mathématiques, puis un diplôme du PAREO option sciences, avant d'intégrer le BTS SIO option SISR. J'ai toujours aimé l'informatique, et plus encore tout ce qui touche aux systèmes et aux réseaux : comprendre une infrastructure, la construire, la dépanner et la sécuriser au quotidien.</p>
+  </div>
+  <h2>Mon parcours</h2>
+  <ul class="timeline">
+    <li><strong>Bac général</strong> : spécialités physique-chimie et mathématiques 2024 </li>
+    <li><strong>Diplôme du PAREO</strong> : option sciences 2025 </li>
+    <li><strong>BTS SIO option SISR</strong> : en cours</li>
+  </ul>
+  <h2>Le BTS SIO</h2>
+  <div class="grille">
+    <div class="projet postit-jaune"><h3>BTS SIO option SISR</h3><p>Solutions d'infrastructure, systèmes et réseaux : serveurs, équipements réseau, supervision et sécurité.</p></div><div class="projet postit-menthe"><h3>Mon rôle en entreprise</h3><p>Support utilisateurs N1/N2, traitement des tickets, gestion du parc informatique et déploiement de postes.</p></div>
+  </div>
+  <h2>Entreprise et école</h2>
+  <div class="grille">
+    <div class="projet postit-rose depliable" role="button" tabindex="0" aria-expanded="false" aria-controls="details-entreprise">
+      <h3>Entreprise <span class="chevron" aria-hidden="true">▾</span></h3>
+      <p class="indice-clique">clique ici pour dérouler</p>
+      <div class="details" id="details-entreprise">
+        <div class="details-int">
+          <ul>
+            <li><b>Nom</b><span class="valeur">Ministère de l'intérieur</span></li>
+            <li><b>Secteur</b><span class="valeur">Public</span></li>
+            <li><b>Tuteur / tutrice</b><span class="valeur">Stéphane</span></li>
+            <li><b>Mes missions</b><span class="valeur">Résolution des tickets</span></li>
+          </ul>
+          <p class="griffonne">les infos de mon entreprise ✏️</p>
+        </div>
+      </div>
+    </div>
+    <div class="projet postit-ciel depliable" role="button" tabindex="0" aria-expanded="false" aria-controls="details-ecole">
+      <h3>École <span class="chevron" aria-hidden="true">▾</span></h3>
+      <p class="indice-clique">clique ici pour dérouler</p>
+      <div class="details" id="details-ecole">
+        <div class="details-int">
+          <ul>
+            <li><b>Établissement</b><span class="valeur">Schola Nova</span></li>
+            <li><b>Ville</b><span class="valeur">Paris</span></li>
+            <li><b>Formation</b><span class="valeur">BTS SIO option SISR</span></li>
+            <li><b>Session</b><span class="valeur">2027</span></li>
+            <li><b>Durée</b><span class="valeur">2 ans</span></li>
+            <li><b>Au programme</b><span class="valeur">réseaux, systèmes, cybersécurité</span></li>
+          </ul>
+          <p class="griffonne">les infos de ma formation 📌</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="logos">
+    <figure class="cadre-logo" data-logo="entreprise">
+      <span class="etiquette">logo de mon entreprise</span>
+      <div class="slot-logo"><span class="defaut">colle ton logo ici<small>images/logo-entreprise.png</small></span><!-- ou .jpg / .webp — dépose le fichier dans le dossier images/, il s'affichera tout seul --></div>
+    </figure>
+    <figure class="cadre-logo" data-logo="ecole">
+      <span class="etiquette">logo de mon école</span>
+      <div class="slot-logo"><span class="defaut">colle ton logo ici<small>images/logo-ecole.png</small></span><!-- ou .jpg / .webp — dépose le fichier dans le dossier images/, il s'affichera tout seul --></div>
+    </figure>
+  </div>
+  <!-- ===== Mon équipe : organigramme sans noms (uniquement les postes) =====
+       Pour ajouter une personne sous un chef : copie une ligne <li><div class="orga-carte">...</div></li>
+       dans le <ul> de ce chef. Les traits se placent tout seuls. -->
+  <div class="orga">
+    <span class="etiquette">mon équipe</span>
+    <p class="orga-titre">L'équipe informatique du Ministère de l'Intérieur</p>
+    <div class="arbre">
+      <ul>
+        <li><div class="orga-carte orga-chef"><b>Chef</b><span>de l'informatique</span></div>
+          <ul>
+            <li><div class="orga-carte orga-chef"><b>Chef adjoint</b><span>de l'informatique</span></div>
+              <ul>
+                <li><div class="orga-carte orga-branche"><b>Chef</b><span>du magasin</span></div>
+                  <ul><li><div class="orga-carte"><b>Agent</b><span>magasin</span></div></li></ul>
+                </li>
+                <li><div class="orga-carte orga-branche"><b>Chef</b><span>des sites extérieurs</span></div></li>
+                <li><div class="orga-carte orga-branche"><b>Chef</b><span>des puces téléphoniques</span></div>
+                  <ul>
+                    <li><div class="orga-carte"><b>Agent</b><span>téléphonie</span></div></li>
+                    <li><div class="orga-carte"><b>Agent</b><span>téléphonie</span></div></li>
+                  </ul>
+                </li>
+                <li><div class="orga-carte orga-branche"><b>Chef</b><span>des techniciens</span></div>
+                  <ul>
+                    <li><div class="orga-carte"><b>Technicien</b></div></li>
+                    <li><div class="orga-carte"><b>Technicien</b></div></li>
+                    <li><div class="orga-carte"><b>Technicien</b></div></li>
+                    <li><div class="orga-carte orga-tuteur"><b>Technicien</b><span>mon tuteur</span></div>
+                      <ul><li><div class="orga-carte orga-moi"><b>Moi</b><span>alternant</span></div></li></ul>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <h2>CV</h2>
+  <p>Mon CV à jour, au format PDF.</p>
+  <a class="btn" href="cv.pdf">Télécharger mon CV (PDF)</a>
+  <h2>Certifications</h2>
+  <p>Mes certifications et badges obtenus.</p>
+  <div class="certifs">
+    <div class="certif">
+      <img src="images/badge-cisco-intro-cyber.png" alt="Badge Cisco Introduction to Cybersecurity">
+      <div>
+        <h3>Introduction to Cybersecurity</h3>
+        <p class="certif-org">Cisco Networking Academy · obtenu le 9 décembre 2026</p>
+        <p>Bases de la cybersécurité, menaces et attaques courantes, protection en ligne et protection des organisations.</p>
+        <a href="Certificat-Cisco-Introduction-Cybersecurity.pdf" target="_blank" rel="noopener">Voir le certificat (PDF)</a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>Subhan ILYAS - Portfolio BTS SIO option SISR <span class="signature">— cousu main &amp; épinglé avec ❤️</span></footer>
+<script src="script.js" defer></script>
+</body>
+</html>
