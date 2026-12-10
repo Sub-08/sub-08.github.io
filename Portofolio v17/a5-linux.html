@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A5 : TP Linux - Installation de Debian sous VMware - Subhan ILYAS | BTS SIO SISR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div>
+  <a class="logo" href="index.html">&lt;Subhan.SISR /&gt;</a>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="presentation.html">Présentation</a>
+    <a href="epreuves.html">Épreuves</a>
+    <a href="atelier.html">Projets</a>
+    <a href="veille.html">Veille</a>
+  </nav>
+  <a class="btn-contact" href="contact.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>Contact</a>
+</div></header>
+<main>
+<h1>A5 : TP Linux - Installation de Debian sous VMware</h1>
+<p class="sous-titre">Contexte : TP en formation - Date : 29 octobre 2026</p>
+<h2>Contexte et besoin</h2><ul><li>Dans le cadre du module d'administration et de déploiement d'infrastructure, l'objectif était de créer une machine virtuelle Linux et d'y installer Debian en respectant un cahier des charges précis.</li><li>Configuration demandée : 4 processeurs virtuels (2 processeurs × 2 cœurs), 4 Go de RAM, un disque de 100 Go en allocation dynamique, une carte réseau en mode NAT et un démarrage en UEFI.</li><li>Nom de la machine : mon nom de famille. Utilisateur : mon prénom.</li></ul>
+<h2>Mise en œuvre</h2><ul><li>Création de la VM sous VMware Workstation en mode personnalisé (Linux, Debian 64 bits), réglage du CPU, de la mémoire, du disque et du réseau.</li><li>Passage du BIOS traditionnel à l'UEFI dans les options avancées, puis montage de l'ISO Debian dans le lecteur virtuel.</li><li>Installation de Debian : langue et clavier français, nom de la machine, mot de passe root et création de l'utilisateur, partitionnement assisté sur tout le disque, installation de GRUB.</li></ul>
+<div class="galerie">
+<figure class="guide-ref"><a href="images/a5-ram.jpg" target="_blank" rel="noopener"><img src="images/a5-ram.jpg" alt="Mémoire de la VM réglée sur 4 Go (4096 Mo)."></a><figcaption>Mémoire de la VM réglée sur 4 Go (4096 Mo).</figcaption></figure>
+<figure class="guide-ref"><a href="images/a5-disque.jpg" target="_blank" rel="noopener"><img src="images/a5-disque.jpg" alt="Disque virtuel de 100 Go en allocation dynamique."></a><figcaption>Disque virtuel de 100 Go en allocation dynamique.</figcaption></figure>
+<figure class="guide-ref"><a href="images/a5-partitions.jpg" target="_blank" rel="noopener"><img src="images/a5-partitions.jpg" alt="Partitionnement assisté : partition EFI, partition racine en ext4 et swap."></a><figcaption>Partitionnement assisté : partition EFI, partition racine en ext4 et swap.</figcaption></figure>
+</div>
+<p class="legende">Clique sur une image pour l'agrandir.</p>
+<h2>Tests et résultats</h2><ul><li>Vérification de l'identité de la machine et de l'utilisateur avec <code>hostname</code>, <code>whoami</code> et <code>uname -a</code>.</li><li>Contrôle du matériel alloué avec <code>lscpu</code>, <code>free -h</code> et <code>lsblk</code> : 4 cœurs, 4 Go de RAM, disque de 100 Go bien partitionné.</li><li>Contrôle du réseau avec <code>ip a</code> (adresse IP obtenue en DHCP) et <code>ping 8.8.8.8</code> (accès à Internet, 0 % de perte).</li><li>Résultat : la machine est stable, connectée et conforme au cahier des charges, prête à accueillir de futurs services.</li></ul>
+<div class="galerie">
+<figure class="guide-ref"><a href="images/a5-lsblk.jpg" target="_blank" rel="noopener"><img src="images/a5-lsblk.jpg" alt="free -h et lsblk : mémoire et partitions conformes."></a><figcaption>free -h et lsblk : mémoire et partitions conformes.</figcaption></figure>
+<figure class="guide-ref"><a href="images/a5-ip.jpg" target="_blank" rel="noopener"><img src="images/a5-ip.jpg" alt="ip a : la carte réseau a bien obtenu une adresse IP en DHCP."></a><figcaption>ip a : la carte réseau a bien obtenu une adresse IP en DHCP.</figcaption></figure>
+<figure class="guide-ref"><a href="images/a5-ping.jpg" target="_blank" rel="noopener"><img src="images/a5-ping.jpg" alt="ping 8.8.8.8 : 4 paquets envoyés, 4 reçus, accès Internet validé."></a><figcaption>ping 8.8.8.8 : 4 paquets envoyés, 4 reçus, accès Internet validé.</figcaption></figure>
+<figure class="guide-ref"><a href="images/a5-historique.jpg" target="_blank" rel="noopener"><img src="images/a5-historique.jpg" alt="Historique des commandes de vérification."></a><figcaption>Historique des commandes de vérification.</figcaption></figure>
+</div>
+<h2>Compétences mobilisées</h2><ul><li>Créer et paramétrer une machine virtuelle sous VMware Workstation.</li><li>Installer et configurer un système Linux Debian (utilisateurs, partitionnement, UEFI, GRUB).</li><li>Vérifier un système et un réseau en ligne de commande.</li><li>Respecter un cahier des charges et rédiger un compte rendu technique.</li><li><b>Compétences du référentiel :</b> mettre à disposition des utilisateurs un service informatique, gérer le patrimoine informatique.</li></ul>
+<p><a class="btn" href="TP-Linux-Subhan-ILYAS.pdf" target="_blank" rel="noopener">Voir le compte rendu complet (PDF)</a></p>
+<p><a class="btn" href="atelier.html">Retour aux projets</a></p>
+</main>
+<footer>Subhan ILYAS - Portfolio BTS SIO option SISR</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
